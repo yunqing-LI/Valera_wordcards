@@ -30,16 +30,26 @@ window.LESSONS = {
     topic: "Числа от 1 до 10",
     preview: "一 · 二 · 三 · 四 · 五 · 六 · 七 · 八 · 九 · 十",
     cards: [
-      { word: "一", pinyin: "yī",   meaning: "один",   image: "word/一.jpg" },
-      { word: "二", pinyin: "èr",   meaning: "два",    image: "word/二.jpg" },
-      { word: "三", pinyin: "sān",  meaning: "три",    image: "word/三.jpg" },
-      { word: "四", pinyin: "sì",   meaning: "четыре", image: "word/四.jpg" },
-      { word: "五", pinyin: "wǔ",   meaning: "пять",   image: "word/五.jpg" },
-      { word: "六", pinyin: "liù",  meaning: "шесть",  image: "word/六.jpg" },
-      { word: "七", pinyin: "qī",   meaning: "семь",   image: "word/七.jpg" },
-      { word: "八", pinyin: "bā",   meaning: "восемь", image: "word/八.jpg" },
-      { word: "九", pinyin: "jiǔ",  meaning: "девять", image: "word/九.jpg" },
-      { word: "十", pinyin: "shí",  meaning: "десять", image: "word/十.jpg" }
+      { word: "一", pinyin: "yī",   meaning: "один",   image: "word/一-数字.jpg" },
+      { word: "一", pinyin: "yī",   meaning: "один",   image: "word/一-物品.jpg" },
+      { word: "二", pinyin: "èr",   meaning: "два",    image: "word/二-数字.jpg" },
+      { word: "二", pinyin: "èr",   meaning: "два",    image: "word/二-物品.jpg" },
+      { word: "三", pinyin: "sān",  meaning: "три",    image: "word/三-数字.jpg" },
+      { word: "三", pinyin: "sān",  meaning: "три",    image: "word/三-物品.jpg" },
+      { word: "四", pinyin: "sì",   meaning: "четыре", image: "word/四-数字.jpg" },
+      { word: "四", pinyin: "sì",   meaning: "четыре", image: "word/四-物品.jpg" },
+      { word: "五", pinyin: "wǔ",   meaning: "пять",   image: "word/五-数字.jpg" },
+      { word: "五", pinyin: "wǔ",   meaning: "пять",   image: "word/五-物品.jpg" },
+      { word: "六", pinyin: "liù",  meaning: "шесть",  image: "word/六-数字.jpg" },
+      { word: "六", pinyin: "liù",  meaning: "шесть",  image: "word/六-物品.jpg" },
+      { word: "七", pinyin: "qī",   meaning: "семь",   image: "word/七-数字.jpg" },
+      { word: "七", pinyin: "qī",   meaning: "семь",   image: "word/七-物品.jpg" },
+      { word: "八", pinyin: "bā",   meaning: "восемь", image: "word/八-数字.jpg" },
+      { word: "八", pinyin: "bā",   meaning: "восемь", image: "word/八-物品.jpg" },
+      { word: "九", pinyin: "jiǔ",  meaning: "девять", image: "word/九-数字.jpg" },
+      { word: "九", pinyin: "jiǔ",  meaning: "девять", image: "word/九-物品.jpg" },
+      { word: "十", pinyin: "shí",  meaning: "десять", image: "word/十-数字.jpg" },
+      { word: "十", pinyin: "shí",  meaning: "десять", image: "word/十-物品.jpg" }
     ]
   }
 };
